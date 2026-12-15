@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "1.3.3",
-  "apkUrl": "https://github.com/zyeemzia/grconverterpro-distr/releases/download/v1.3.3/bdmgrcp.apk",
-  "changeLog": "BD MIL GR CONVERTER PRO 1.3.3\n\n• Landscape: content sits beside the map, every field visible\n• New splash screen for dark theme\n• Share saved routes to another phone and FOLLOW them there\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
-  "sha256": "3328c1cdb01d819734ec009f491bc25dd0394d1f7b36c3ab2d2f427c63edbb12"
+  "versionCode": 24,
+  "versionName": "1.3.4",
+  "apkUrl": "https://github.com/zyeemzia/grconverterpro-distr/releases/download/v1.3.4/bdmgrcp.apk",
+  "changeLog": "BD MIL GR CONVERTER PRO 1.3.4\n\n• Landscape: content sits beside the map, every field visible\n• New splash screen for dark theme\n• Share saved routes to another phone and FOLLOW them there\n• In-app updates: a notification when a new version is out, then download and install inside the app; the download is checked before it installs\n• App icon follows the light / dark theme\n• Portrait and landscape layouts checked on every screen\n• Tactical Suite: new BD MIL WX icon\n• Faster, smoother, bug fixes",
+  "sha256": "cb3e52a9676bd5948f865ff73a0c612fea321ed64235fad004e64c091672057f"
 }
